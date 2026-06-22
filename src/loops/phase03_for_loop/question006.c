@@ -1,0 +1,30 @@
+#include <limits.h>
+#include <stdbool.h>
+#include <stdio.h>
+#include <stdlib.h>
+
+#define MIN(a, b) ((a) < (b) ? (a) : (b))
+#define MAX(a, b) ((a) > (b) ? (a) : (b))
+
+int main(void) {
+    // Question 6: Calculate and print the factorial of a given number.
+    int number = 6;
+    long long factorial = 1;
+
+    for (int value = 1; value <= number; value++) {
+        factorial *= value;
+    }
+
+    printf("%g", (double)(number));
+    printf("%s", "! = ");
+    printf("%g", (double)(factorial));
+    printf("\n");
+    return 0;
+}
+
+/*
+ * Explanation:
+ * We use a loop to multiply numbers step by step to build factorial values.
+ * For a normal factorial question, the product is printed after the loop completes.
+ * For a Strong number, factorials of individual digits are added and compared with the original number.
+ */
